@@ -1,7 +1,7 @@
 Wiki pages
 
 * [[Main(tenance)|Home]]
-* [[Station list|Stations/Stations]]
+* [[Station list|Stations]]
 
 External links
 
